@@ -47,8 +47,8 @@ Manifest 只保留标准 `android:label` / `android:description` / `android:icon
 | `org.telegram.messenger` | Telegram 官方 |
 | `org.telegram.messenger.beta` | Telegram Beta |
 | `org.thunderdog.challegram` | Challegram |
-| `com.exteremine.messenger` | Nekogram |
-| `tw.nekomimi.nekogram` | Nekogram 分支 |
+| `com.exteremine.messenger` | Nekogram（墙裂反对使用neko） |
+| `tw.nekomimi.nekogram` | Nekogram 分支（墙裂反对使用neko） |
 | `org.forkgram.messenger` | ForkGram |
 | `me.polar.messenger` | Polar 客户端 |
 
