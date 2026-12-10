@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景：蓝紫渐变圆角 -->
+    <path android:pathData="M22,4 L86,4 A18,18 0 0 1 104,22 L104,86 A18,18 0 0 1 86,104 L22,104 A18,18 0 0 1 4,86 L4,22 A18,18 0 0 1 22,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="4" android:startY="4"
+                android:endX="104" android:endY="104">
+                <item android:offset="0" android:color="#1F8FEF" />
+                <item android:offset="1" android:color="#5B5BD6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 点击涟漪（指尖） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeAlpha="0.55"
+        android:pathData="M73,62 A9,9 0 1 0 73,80 A9,9 0 1 0 73,62 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.3"
+        android:pathData="M73,57 A14,14 0 1 0 73,85 A14,14 0 1 0 73,57 Z" />
+
+    <!-- 中央白色播放圆钮 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 A30,30 0 1 0 54,80 A30,30 0 1 0 54,20 Z" />
+
+    <!-- 播放三角形 -->
+    <path
+        android:fillColor="#1F6FEF"
+        android:pathData="M46,39 L65,50 L46,61 Z" />
+
+    <!-- 左上蓝牙符号 -->
+    <group
+        android:translateX="9"
+        android:translateY="9"
+        android:scaleX="0.95"
+        android:scaleY="0.95">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M17.71,7.71L12,2H11v10.59L6.41,8 5,9.41 10.59,15 5,20.59 6.41,22 11,17.41V22h1l5.71,-5.71 -4.3,-4.29L17.71,7.71zM13,5.83l1.88,1.88L13,9.59V5.83zM13,18.17v-3.76l1.88,1.88L13,18.17z" />
+    </group>
+
+    <!-- 手指：从右下伸入，指尖点在圆钮右下缘 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F3C6A8"
+        android:strokeWidth="17"
+        android:strokeLineCap="round"
+        android:pathData="M100,102 L75,75" />
+    <path
+        android:fillColor="#F3C6A8"
+        android:pathData="M75,66.5 A8.5,8.5 0 1 0 75,83.5 A8.5,8.5 0 1 0 75,66.5 Z" />
+    <!-- 指尖指甲 -->
+    <path
+        android:fillColor="#FBE3D6"
+        android:pathData="M71,70.5 Q75,68.5 78,71.5 Q75,73.5 71,70.5 Z" />
+</vector>

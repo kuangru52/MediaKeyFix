@@ -1,0 +1,24 @@
+# 构建产物
+.gradle/
+build/
+app/build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 本地配置（含本机 SDK 路径，不入库）
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.cxx/
+
+# 交付物与预览图（APK 通过 GitHub Release 上传）
+dist/*.apk
+dist/icon_preview.png
